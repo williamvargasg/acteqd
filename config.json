@@ -1,0 +1,27 @@
+{
+  "base_url": "https://www.nafarrate.com",
+  "max_workers": 3,
+  "delay_between_requests": 0.5,
+  "max_retries": 3,
+  "timeout": 10,
+  "use_selenium": false,
+  "headless_browser": true,
+  "max_products_per_category": 500,
+  "max_pages_per_category": 20,
+  "save_images": false,
+  "output_formats": [
+    "excel",
+    "json"
+  ],
+  "categories_to_scrape": [
+    "diagnostico-fisico",
+    "cuidado-en-casa",
+    "especialidades"
+  ],
+  "brands_to_scrape": [
+    "welch-allyn",
+    "omron",
+    "3m",
+    "littmann"
+  ]
+}
